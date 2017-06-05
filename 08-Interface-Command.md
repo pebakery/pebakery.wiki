@@ -9,9 +9,7 @@ Follow coding guideline for optimization
 
 ## UserInput
 ### UserInput,DirPath
-#### Alias
-Retrieve,Dir
+Alias: `Retrieve,Dir`
 
 ### UserInput,FilePath
-#### Alias
-Retreive,File
+Alias: `Retrieve,File`
