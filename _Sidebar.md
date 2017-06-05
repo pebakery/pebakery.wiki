@@ -1,5 +1,5 @@
-# Commands
-1. File
+## Commands
+1. [[File|01 File Command]]
 2. Registry
 3. Text
 4. INI
