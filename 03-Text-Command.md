@@ -1,17 +1,11 @@
-# Text
+# Text Command
 ## TXTAddLine
-
-### Optimization
-Adjacent TXTAddLine commands which target into same file is optimized by PEBakery.
-As a result, number of file IO will be reduced.
+**Notice**: Follow coding guideline for optimization
 
 ## TXTReplace
 
 ## TXTDelLine
-
-### Optimization
-Adjacent TXTDelLine commands which target same file is optimized by PEBakery.
-As a result, number of file IO will be reduced.
+**Notice**: Follow coding guideline for optimization
 
 ## TXTDelSpaces
 
