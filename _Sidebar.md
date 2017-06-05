@@ -1,4 +1,4 @@
-## Commands
+## Command List
 1. [[File|01 File Command]]
 2. [[Registry|02 Registry Command]]
 3. [[Text|03 Text Command]]
@@ -14,3 +14,5 @@
 13. [[Branch|13 Branch Command]]
 14. [[Control|14 Control Command]]
 ### [[Deprecated Commands|Deprecated Commands]]
+
+## Coding Guide
