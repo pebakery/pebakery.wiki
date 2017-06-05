@@ -6,9 +6,8 @@
 
 ## Echo
 
-## UserInput
-### UserInput,DirPath
+## UserInput,DirPath
 **Alias**: `Retrieve,Dir`
 
-### UserInput,FilePath
+## UserInput,FilePath
 **Alias**: `Retrieve,File`
