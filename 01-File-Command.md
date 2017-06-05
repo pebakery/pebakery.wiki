@@ -4,18 +4,15 @@
 ## FileDelete
 
 ## FileRename
-### Alias
-`FileMove`
+**Alias**: `FileMove`
 
 ## FileCreateBlank
 
 ## FileSize
-### Alias
-`Retrieve,DirSize`
+**Alias**: `Retrieve,DirSize`
 
 ## FileVersion
-### Alias
-`Retrieve,FileVersion`
+**Alias**: `Retrieve,FileVersion`
 
 ## DirCopy
 
@@ -26,5 +23,4 @@
 ## DirMake
 
 ## DirSize
-### Alias
-`Retrieve,DirSize`
+**Alias**: `Retrieve,DirSize`
