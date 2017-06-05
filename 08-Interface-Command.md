@@ -1,7 +1,6 @@
 # Interface Command
 ## Visible
-### Note
-Follow coding guideline for optimization
+**Notice**: Follow coding guideline for optimization
 
 ## Message
 
@@ -9,7 +8,7 @@ Follow coding guideline for optimization
 
 ## UserInput
 ### UserInput,DirPath
-Alias: `Retrieve,Dir`
+**Alias**: `Retrieve,Dir`
 
 ### UserInput,FilePath
-Alias: `Retrieve,File`
+**Alias**: `Retrieve,File`
