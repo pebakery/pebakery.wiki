@@ -6,6 +6,6 @@
 ## ExtractAllFiles
 
 ## ExtractAllFilesIfNotExist
-Notice: **Will be deprecated**
+**Notice**: Will be deprecated
 
 ## Encode
